@@ -2,7 +2,7 @@
 // @name         Pending Reports -> Orders Tab (Geom + Geom Ext)
 // @namespace    http://tampermonkey.net/
 // @version      2.2
-// @description  Extract pending reports from Nearmap Geom and Geom Ext to Orders tab
+// @description  Extract pending reports
 // @author       you
 // @match        https://apps.nearmap.com/geom/pending*
 // @match        https://apps.nearmap.com/geom-ext/pending*
